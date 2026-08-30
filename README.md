@@ -152,25 +152,7 @@ For FY2022 to FY2024: `CAGR = (FY2024 / FY2022)^(1/2) - 1`
 -   Secondary research findings are the conclusions recorded in the
     workbook.
 
-## QA Note
 
-The workbook's `Validation Summary` describes Q9 as using an India-wide
-2W/4W CAGR, while the visible Q9 formulas and methodology use **each
-state's own FY2022--FY2024 CAGR**. This README follows the actual Q9
-formula/methodology shown in the workbook.
-
-## Interview Story
-
-A concise presentation flow: 1. Start with the Dashboard. 2. Explain EV
-growth and 2W dominance. 3. Show high-penetration states. 4. Discuss the
-4W competitive landscape. 5. Explain CAGR/penetration methodology. 6.
-Present secondary research. 7. Finish with the three AtliQ
-recommendations.
-
-## Portfolio Title
-
-**AtliQ Motors --- India EV Market Analysis \| Excel Data Analytics
-Project**
 
 ## Skills Demonstrated
 
