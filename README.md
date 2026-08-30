@@ -1,11 +1,28 @@
-# AtliQ Motors --- India EV Market Study
+# 🚗 AtliQ Motors — India EV Market Analysis
 
-## Overview
+> **Excel-based analysis of India's EV market for AtliQ Motors, covering sales, penetration, manufacturers, CAGR, revenue, forecasting and strategic recommendations.**
+
+## 📌 Overview
 
 Excel-based EV market analysis for AtliQ Motors covering FY2022--FY2024,
 combining primary analysis (Q1--Q10) with secondary research (SR1--SR6).
 
-## Objectives
+## 🔑 Key Insights
+
+- FY2024 EV sales reached **1,019,593 units**.
+- 2-wheelers accounted for the majority of FY2024 EV sales with **932,692 units**.
+- 4-wheeler EV sales reached **86,901 units** in FY2024.
+- **Goa** recorded the highest combined FY2024 EV penetration at **13.75%**.
+- **Tata Motors** led FY2024 4-wheeler EV sales with **48,181 units**.
+- **OLA ELECTRIC** led FY2024 2-wheeler EV sales with **322,489 units**.
+- **March** was the peak cumulative EV-sales month at **291,587 units**, while **June** was the lowest at **106,709 units**.
+- Based on the assumed average prices in the workbook, estimated 4W revenue growth from FY2022 to FY2024 was **367.79%**.
+
+## 📊 Dashboard Preview
+
+![AtliQ Motors EV Dashboard](images/dashboard.png)
+
+## 🎯 Objectives
 
 -   Analyze EV sales by vehicle category, manufacturer, state, quarter
     and month.
@@ -15,7 +32,7 @@ combining primary analysis (Q1--Q10) with secondary research (SR1--SR6).
 -   Build a CAGR-based 2030 EV sales scenario.
 -   Translate findings into strategic recommendations.
 
-## Workbook Structure
+## 📁 Workbook Structure
 
 -   `State Data` --- state-level sales data.
 -   `Maker Data` --- manufacturer-level EV sales data.
@@ -27,7 +44,7 @@ combining primary analysis (Q1--Q10) with secondary research (SR1--SR6).
 -   `Executive Summary` --- management takeaways and recommendations.
 -   `Dashboard` --- final visual dashboard.
 
-## Key FY2024 Results
+## 📊 Key FY2024 Results
 
 -   Total EV sales: **1,019,593**
 -   2W EV sales: **932,692**
@@ -37,7 +54,7 @@ combining primary analysis (Q1--Q10) with secondary research (SR1--SR6).
 -   Leading 4W maker by FY2024 volume: **Tata Motors --- 48,181**
 -   Leading 2W maker by FY2024 volume: **OLA ELECTRIC --- 322,489**
 
-## Top FY2024 Penetration States
+## 🗺️ Top FY2024 Penetration States
 
 1.  Goa --- 13.75%
 2.  Kerala --- 11.59%
@@ -50,7 +67,7 @@ combining primary analysis (Q1--Q10) with secondary research (SR1--SR6).
 9.  Tamil Nadu --- 5.49%
 10. Puducherry --- 5.37%
 
-## 4W Competitive Landscape
+## 🏭 4W Competitive Landscape
 
 FY2024 top five: - Tata Motors --- 48,181 - Mahindra & Mahindra ---
 23,346 - MG Motor --- 8,829 - BYD India --- 1,466 - Hyundai Motor ---
@@ -59,12 +76,12 @@ FY2024 top five: - Tata Motors --- 48,181 - Mahindra & Mahindra ---
 BYD India has the highest FY2022--FY2024 CAGR among these five at
 **566.52%**, while Tata Motors leads absolute volume.
 
-## Seasonality
+## 📅 Seasonality
 
 Across the workbook's FY2022--FY2024 monthly aggregation: - Peak:
 **March --- 291,587** - Low: **June --- 106,709**
 
-## Revenue Scenario
+## 💰 Revenue Scenario
 
 Assumed average prices: - 2W EV: **₹85,000** - 4W EV: **₹15,00,000**
 
@@ -74,7 +91,7 @@ FY2023→FY2024: **83.08%**
 
 These are estimates based on unit volume × assumed average price.
 
-## 2030 Projection
+## 🔮 2030 Projection
 
 The workbook projects each top-10 penetration state's FY2024 EV sales
 using that state's FY2022--FY2024 CAGR for six additional years.
@@ -84,7 +101,7 @@ Formula: `Projected 2030 = FY2024 EV Sales × (1 + CAGR)^6`
 This is a **mathematical scenario**, not a market forecast. High
 historical CAGR can produce very large projected values.
 
-## Secondary Research
+## 🔎 Secondary Research
 
 ### SR1 --- Purchase Drivers
 
@@ -125,7 +142,7 @@ connectivity.
 3.  Manufacture in Tamil Nadu and initially prioritize
     high-EV-penetration markets.
 
-## Analytical Methods
+## 🧮 Analytical Methods
 
 ### EV Penetration
 
@@ -139,7 +156,11 @@ For FY2022 to FY2024: `CAGR = (FY2024 / FY2022)^(1/2) - 1`
 
 `Estimated Revenue = EV Units Sold × Assumed Average Price`
 
-## Data Quality / Limitations
+## 🔍 QA Note
+
+The workbook's `Validation Summary` describes Q9 as using an "India-wide 2W/4W CAGR", while the visible Q9 formulas and methodology use **each state's own FY2022–FY2024 CAGR** to project that state's FY2024 EV sales. This README follows the visible Q9 formula/methodology.
+
+## ⚠️ Data Quality / Limitations
 
 -   Q3 finds no decline in overall EV penetration among states with
     available FY2022 data; Sikkim remains at 0%.
@@ -154,7 +175,36 @@ For FY2022 to FY2024: `CAGR = (FY2024 / FY2022)^(1/2) - 1`
 
 
 
-## Skills Demonstrated
+## 📂 Project Files
+
+| File / Folder | Description |
+|---|---|
+| [`excel/AtliQ_Motors_EV_Market_Study.xlsx`](excel/AtliQ_Motors_EV_Market_Study.xlsx) | Complete Excel analysis, Q1–Q10, secondary research and dashboard |
+| [`presentation/AtliQ_Motors_EV_Market_Study_Presentation.pptx`](presentation/AtliQ_Motors_EV_Market_Study_Presentation.pptx) | Executive presentation of findings and recommendations |
+| [`documentation/`](documentation/) | Supporting project documentation |
+| [`data/`](data/) | Source/reference data |
+| [`images/dashboard.png`](images/dashboard.png) | Dashboard preview |
+
+## 👨‍💻 Portfolio / Interview Positioning
+
+**Project title:**  
+**AtliQ Motors — India EV Market Analysis | Excel Data Analytics Project**
+
+**Business story:**  
+**Business Problem → Data Analysis → Insights → Strategy**
+
+### Interview Flow
+
+1. Start with the dashboard.
+2. Explain overall EV growth and 2W dominance.
+3. Highlight the highest-penetration states.
+4. Discuss the 4W competitive landscape.
+5. Explain one method such as CAGR or EV penetration.
+6. Present the secondary-research findings.
+7. Finish with the three strategic recommendations.
+8. Clearly explain the assumptions behind revenue estimates and 2030 projections.
+
+## 🛠️ Skills Demonstrated
 
 `Microsoft Excel` · `PivotTables` · `GETPIVOTDATA` · `CAGR` ·
 `EV Penetration` · `Revenue Estimation` · `Dashboarding` ·
