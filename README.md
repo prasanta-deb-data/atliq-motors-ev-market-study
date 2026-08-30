@@ -185,24 +185,6 @@ The workbook's `Validation Summary` describes Q9 as using an "India-wide 2W/4W C
 | [`data/`](data/) | Source/reference data |
 | [`images/dashboard.png`](images/dashboard.png) | Dashboard preview |
 
-## 👨‍💻 Portfolio / Interview Positioning
-
-**Project title:**  
-**AtliQ Motors — India EV Market Analysis | Excel Data Analytics Project**
-
-**Business story:**  
-**Business Problem → Data Analysis → Insights → Strategy**
-
-### Interview Flow
-
-1. Start with the dashboard.
-2. Explain overall EV growth and 2W dominance.
-3. Highlight the highest-penetration states.
-4. Discuss the 4W competitive landscape.
-5. Explain one method such as CAGR or EV penetration.
-6. Present the secondary-research findings.
-7. Finish with the three strategic recommendations.
-8. Clearly explain the assumptions behind revenue estimates and 2030 projections.
 
 ## 🛠️ Skills Demonstrated
 
