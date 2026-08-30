@@ -124,12 +124,12 @@ limitation.
 
 ### SR4 --- Brand Ambassador
 
-The workbook recommends **Amitabh Bachchan**, supported by credible
+ **Amitabh Bachchan**, supported by credible
 product communication and a digital/influencer layer.
 
 ### SR5 --- Manufacturing State
 
-The workbook recommends **Tamil Nadu** based on its automotive/EV
+**Tamil Nadu** based on its automotive/EV
 ecosystem, incentives, supplier base, workforce and logistics
 connectivity.
 
@@ -158,7 +158,7 @@ For FY2022 to FY2024: `CAGR = (FY2024 / FY2022)^(1/2) - 1`
 
 ## 🔍 QA Note
 
-The workbook's `Validation Summary` describes Q9 as using an "India-wide 2W/4W CAGR", while the visible Q9 formulas and methodology use **each state's own FY2022–FY2024 CAGR** to project that state's FY2024 EV sales. This README follows the visible Q9 formula/methodology.
+The `Validation Summary` describes Q9 as using an "India-wide 2W/4W CAGR", while the visible Q9 formulas and methodology use **each state's own FY2022–FY2024 CAGR** to project that state's FY2024 EV sales. This README follows the visible Q9 formula/methodology.
 
 ## ⚠️ Data Quality / Limitations
 
