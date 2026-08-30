@@ -1,134 +1,179 @@
-# AtliQ Motors India – EV Market Entry Analysis
+# AtliQ Motors --- India EV Market Study
 
-## 📌 Project Overview
+## Overview
 
-AtliQ Motors is a leading US-based electric vehicle manufacturer planning to expand into the Indian EV market.
+Excel-based EV market analysis for AtliQ Motors covering FY2022--FY2024,
+combining primary analysis (Q1--Q10) with secondary research (SR1--SR6).
 
-The objective of this project is to analyze India's electric vehicle market and provide data-driven recommendations to AtliQ Motors' management on:
+## Objectives
 
-* Market growth and EV adoption
-* Leading EV manufacturers
-* High-potential states
-* EV penetration
-* Market seasonality
-* Future EV opportunity
-* Revenue potential
-* Manufacturing location
-* Recommended market-entry strategy
+-   Analyze EV sales by vehicle category, manufacturer, state, quarter
+    and month.
+-   Measure EV penetration and CAGR.
+-   Compare states and manufacturers.
+-   Estimate EV revenue using assumed average prices.
+-   Build a CAGR-based 2030 EV sales scenario.
+-   Translate findings into strategic recommendations.
 
-## 🛠️ Tools Used
+## Workbook Structure
 
-* Microsoft Excel
-* Pivot Tables
-* Excel Charts
-* Data Cleaning
-* Exploratory Data Analysis
-* Business Analysis
-* PowerPoint
+-   `State Data` --- state-level sales data.
+-   `Maker Data` --- manufacturer-level EV sales data.
+-   `Date Dimension` --- date/fiscal attributes.
+-   `Q1_Top_Bottom_2W_Makers` through `Q10_Revenue_Growth` --- primary
+    analysis.
+-   `Secondary Research` --- SR1--SR6 findings.
+-   `Validation Summary` --- QA checks for Q1--Q10.
+-   `Executive Summary` --- management takeaways and recommendations.
+-   `Dashboard` --- final visual dashboard.
 
-## 📊 Dataset
+## Key FY2024 Results
 
-The analysis uses EV registration data based on the Vahan dataset provided as part of the Codebasics Resume Project Challenge.
+-   Total EV sales: **1,019,593**
+-   2W EV sales: **932,692**
+-   4W EV sales: **86,901**
+-   Total EV sales FY2022--FY2024: **2,066,111**
+-   Highest combined EV penetration: **Goa --- 13.75%**
+-   Leading 4W maker by FY2024 volume: **Tata Motors --- 48,181**
+-   Leading 2W maker by FY2024 volume: **OLA ELECTRIC --- 322,489**
 
-### Main datasets
+## Top FY2024 Penetration States
 
-* EV sales by state
-* EV sales by vehicle manufacturer
-* Date dimension
+1.  Goa --- 13.75%
+2.  Kerala --- 11.59%
+3.  Karnataka --- 10.18%
+4.  Maharashtra --- 8.60%
+5.  Delhi --- 7.71%
+6.  Chandigarh --- 6.37%
+7.  Odisha --- 6.33%
+8.  Chhattisgarh --- 5.67%
+9.  Tamil Nadu --- 5.49%
+10. Puducherry --- 5.37%
 
-## 🔍 Key Insights
+## 4W Competitive Landscape
 
-### 1. Rapid EV Growth
+FY2024 top five: - Tata Motors --- 48,181 - Mahindra & Mahindra ---
+23,346 - MG Motor --- 8,829 - BYD India --- 1,466 - Hyundai Motor ---
+1,390
 
-EV sales increased significantly between FY2022 and FY2024, indicating strong acceleration in India's EV adoption.
+BYD India has the highest FY2022--FY2024 CAGR among these five at
+**566.52%**, while Tata Motors leads absolute volume.
 
-### 2. EV Adoption is Concentrated
+## Seasonality
 
-High EV penetration is concentrated in states such as:
+Across the workbook's FY2022--FY2024 monthly aggregation: - Peak:
+**March --- 291,587** - Low: **June --- 106,709**
 
-* Goa
-* Kerala
-* Karnataka
-* Maharashtra
-* Delhi
+## Revenue Scenario
 
-### 3. 4-Wheeler Market Leadership
+Assumed average prices: - 2W EV: **₹85,000** - 4W EV: **₹15,00,000**
 
-Tata Motors is the leading 4-wheeler EV manufacturer in the analyzed dataset.
+Estimated revenue growth: - 2W FY2022→FY2024: **269.28%** - 4W
+FY2022→FY2024: **367.79%** - 2W FY2023→FY2024: **28.13%** - 4W
+FY2023→FY2024: **83.08%**
 
-### 4. Karnataka vs Delhi
+These are estimates based on unit volume × assumed average price.
 
-Karnataka provides significantly higher EV sales volume while also maintaining strong EV penetration, making it an attractive scale market.
+## 2030 Projection
 
-### 5. Seasonality
+The workbook projects each top-10 penetration state's FY2024 EV sales
+using that state's FY2022--FY2024 CAGR for six additional years.
 
-March is the strongest month for EV sales in the dataset, while June is comparatively weak.
+Formula: `Projected 2030 = FY2024 EV Sales × (1 + CAGR)^6`
 
-This suggests that inventory, marketing and launch activities should be planned ahead of the March demand peak.
+This is a **mathematical scenario**, not a market forecast. High
+historical CAGR can produce very large projected values.
 
-## 💡 Recommendations
+## Secondary Research
 
-### Market Entry
+### SR1 --- Purchase Drivers
 
-Prioritize:
+Environmental benefits and lower running/ownership costs are identified
+as major 4W EV purchase drivers; charging, battery and affordability
+concerns are also highlighted.
 
-1. Maharashtra
-2. Karnataka
-3. Kerala
+### SR2 --- Subsidies
 
-### Product Strategy
+Central and state incentives can accelerate adoption, with a stronger
+affordability effect expected for 2-wheelers. Gujarat, Maharashtra and
+Delhi are highlighted as strong incentive environments in the researched
+period.
 
-Enter the Indian market with a differentiated premium EV proposition focused on:
+### SR3 --- Charging Infrastructure
 
-* Driving range
-* Technology
-* Total cost of ownership
-* Premium customer experience
+Charging infrastructure is an adoption enabler, but absolute station
+count does not fully explain penetration. Goa and Kerala illustrate this
+limitation.
 
-### Ecosystem Strategy
+### SR4 --- Brand Ambassador
 
-Build partnerships for:
+The workbook recommends **Amitabh Bachchan**, supported by credible
+product communication and a digital/influencer layer.
 
-* Charging infrastructure
-* Financing
-* After-sales service
-* Local suppliers
+### SR5 --- Manufacturing State
 
-### Manufacturing
+The workbook recommends **Tamil Nadu** based on its automotive/EV
+ecosystem, incentives, supplier base, workforce and logistics
+connectivity.
 
-Maharashtra should be the first state evaluated for manufacturing because of its combination of EV demand, automotive ecosystem, charging infrastructure and EV policy support.
+### SR6 --- Top 3 Recommendations
 
-## 📁 Project Files
+1.  Launch a competitive 4W EV focused on TCO, range, safety, warranty,
+    technology and sustainability.
+2.  Build the charging ecosystem through partnerships and
+    home/dealership/highway/workplace charging.
+3.  Manufacture in Tamil Nadu and initially prioritize
+    high-EV-penetration markets.
 
-| File                                                          | Description                           |
-| ------------------------------------------------------------- | ------------------------------------- |
-| `Excel/AtliQ_Motors_EV_Market_Study.xlsx`                     | Complete Excel analysis and dashboard |
-| `Presentation/AtliQ_Motors_EV_Market_Study_Presentation.pptx` | Management presentation               |
-| `Data/`                                                       | Project datasets                      |
-| `Documentation/`                                              | Challenge documentation               |
-| `Images/`                                                     | Dashboard screenshots                 |
+## Analytical Methods
 
-## 📈 Dashboard
+### EV Penetration
 
-The Excel workbook contains an executive dashboard summarizing the major KPIs, market trends and state-level opportunities.
+`EV Penetration = EV Units Sold / Total Vehicle Units Sold`
 
-## 🎯 Business Recommendation
+### CAGR
 
-AtliQ Motors should pursue a **phased India entry strategy**, starting with Maharashtra, Karnataka and Kerala rather than launching nationwide immediately.
+For FY2022 to FY2024: `CAGR = (FY2024 / FY2022)^(1/2) - 1`
 
-The company should build its charging, financing and after-sales ecosystem alongside the vehicle launch and use the initial markets as a foundation for national expansion.
+### Revenue
 
-## 👤 Project Role
+`Estimated Revenue = EV Units Sold × Assumed Average Price`
 
-**Role:** Data Analyst
+## Data Quality / Limitations
 
-**Responsibilities:**
+-   Q3 finds no decline in overall EV penetration among states with
+    available FY2022 data; Sikkim remains at 0%.
+-   Missing FY2022 observations are excluded from decline/CAGR
+    comparisons where required.
+-   Revenue uses assumed average prices rather than actual transaction
+    prices.
+-   CAGR uses only the FY2022 and FY2024 endpoints.
+-   2030 projections assume historical CAGR continues unchanged.
+-   Secondary research findings are the conclusions recorded in the
+    workbook.
 
-* Data preparation
-* Exploratory analysis
-* Market analysis
-* KPI development
-* Excel dashboard development
-* Business insights
-* Strategic recommendations
-* Management presentation
+## QA Note
+
+The workbook's `Validation Summary` describes Q9 as using an India-wide
+2W/4W CAGR, while the visible Q9 formulas and methodology use **each
+state's own FY2022--FY2024 CAGR**. This README follows the actual Q9
+formula/methodology shown in the workbook.
+
+## Interview Story
+
+A concise presentation flow: 1. Start with the Dashboard. 2. Explain EV
+growth and 2W dominance. 3. Show high-penetration states. 4. Discuss the
+4W competitive landscape. 5. Explain CAGR/penetration methodology. 6.
+Present secondary research. 7. Finish with the three AtliQ
+recommendations.
+
+## Portfolio Title
+
+**AtliQ Motors --- India EV Market Analysis \| Excel Data Analytics
+Project**
+
+## Skills Demonstrated
+
+`Microsoft Excel` · `PivotTables` · `GETPIVOTDATA` · `CAGR` ·
+`EV Penetration` · `Revenue Estimation` · `Dashboarding` ·
+`Secondary Research` · `Business Recommendations`
